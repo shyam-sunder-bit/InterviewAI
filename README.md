@@ -10,7 +10,7 @@ InterviewAI is an AI-powered mock interview platform designed to help users prac
 - Backend API Integration
 
 ## Tech Stack
-- **Frontend:** HTML, CSS, JavaScript
+- **Frontend:** React.js, HTML, CSS, JavaScript
 - **Backend:** Python, Flask
 - **Database:** MySQL
 - **AI Integration:** Google Gemini API
