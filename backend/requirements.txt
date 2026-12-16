@@ -1,0 +1,10 @@
+Flask
+Flask-SQLAlchemy
+Flask-JWT-Extended
+Flask-Migrate
+python-dotenv
+PyMySQL
+bcrypt
+PyPDF2
+google-generativeai
+Werkzeug
